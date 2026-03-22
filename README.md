@@ -231,12 +231,6 @@ We see in the listing of post titles that the simple-consensus algorithm is more
 
 We see that the performance of Neeka seems to improve between Test 1 and Test 2, but does not improve between Test 2 and Test 3, which seems to contadict our hypothesis concerning graph density.
 
-# The Future
-
-There are further tests to be run. In our previous tests we assume the existence of only two ideological groups, but in the real-world there are many. Future tests will involve more than two groups.
-
-The best test would be to run the Neeka algorithm on a website so the public can try it out themselves. The federated social networking platform Lemmy is open-source and may be an opportunity for us to implement Neeka in the real-world. If you would like to help with that, email us at [research@neeka.social](mailto:research@neeka.social).
-
 # The End
 
 Thanks for making it all the way to the end! Well, actually… hopefully this is only the beginning! In any case, this is very early work so we appreciate your attention. Personally I am optimistic about the idea of making the internet a better place, but it will require a lot of work! If you want to help out you can email me at [research@neeka.social](mailto:research@neeka.social).
